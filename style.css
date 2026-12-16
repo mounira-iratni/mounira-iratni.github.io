@@ -1,4 +1,4 @@
-/* ========== VARIABLES ========== */
+
 :root {
     --bg: #0a0c12;
     --surface: #11141c;
@@ -17,7 +17,7 @@
     --font-mono: 'JetBrains Mono', ui-monospace, monospace;
 }
 
-/* ========== BASE ========== */
+
 *,
 *::before,
 *::after {
@@ -80,7 +80,7 @@ strong {
     color: transparent;
 }
 
-/* Fond décoratif */
+
 .bg-grid {
     position: fixed;
     inset: 0;
@@ -117,7 +117,7 @@ strong {
     opacity: 0.14;
 }
 
-/* ========== NAVIGATION ========== */
+
 .header {
     position: sticky;
     top: 16px;
@@ -234,7 +234,7 @@ strong {
     transform: translateY(-4px) rotate(-45deg);
 }
 
-/* ========== BOUTONS ========== */
+
 .btn {
     display: inline-flex;
     align-items: center;
@@ -272,7 +272,7 @@ strong {
     background: rgba(79, 209, 197, 0.08);
 }
 
-/* ========== ACCUEIL ========== */
+
 .hero {
     padding: clamp(64px, 10vw, 120px) 0 clamp(48px, 7vw, 80px);
 }
@@ -350,7 +350,7 @@ strong {
     margin-top: 36px;
 }
 
-/* Fiche informations */
+
 .info-card {
     position: relative;
     width: 100%;
@@ -541,7 +541,7 @@ strong {
     letter-spacing: -0.02em;
 }
 
-/* ========== TUILES / TAGS ========== */
+
 .tile {
     background: var(--surface);
     border: 1px solid var(--border);
@@ -607,7 +607,7 @@ strong {
     font-family: var(--font-mono);
 }
 
-/* ========== À PROPOS (BENTO) ========== */
+
 .bento {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -637,7 +637,7 @@ strong {
     margin-top: 12px;
 }
 
-/* ========== EXPÉRIENCES (ONGLETS) ========== */
+
 .tabs {
     display: grid;
     grid-template-columns: 280px 1fr;
@@ -738,7 +738,7 @@ strong {
     margin: 20px 0 12px;
 }
 
-/* ========== PROJETS ========== */
+
 .projects {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -815,7 +815,7 @@ strong {
     padding-top: 24px;
 }
 
-/* ========== FORMATION ========== */
+
 .edu {
     display: grid;
     grid-template-columns: 1.15fr 1fr;
@@ -934,7 +934,7 @@ strong {
     background: var(--gradient);
 }
 
-/* ========== CONTACT ========== */
+
 .contact {
     position: relative;
     text-align: center;
@@ -994,7 +994,7 @@ strong {
     color: var(--muted);
 }
 
-/* ========== PIED DE PAGE ========== */
+
 .footer {
     border-top: 1px solid var(--border);
     padding: 28px 0;
@@ -1013,7 +1013,7 @@ strong {
     color: var(--text);
 }
 
-/* ========== APPARITION ========== */
+
 .reveal {
     opacity: 0;
     transform: translateY(20px);
@@ -1025,9 +1025,9 @@ strong {
     transform: none;
 }
 
-/* ========== RESPONSIVE ========== */
 
-/* Écrans moyens */
+
+
 @media (max-width: 1024px) {
     .bento {
         grid-template-columns: repeat(2, 1fr);
@@ -1038,7 +1038,7 @@ strong {
     }
 }
 
-/* Tablette : menu replié */
+
 @media (max-width: 880px) {
     .nav {
         border-radius: 22px;
@@ -1121,7 +1121,7 @@ strong {
     }
 }
 
-/* Téléphone */
+
 @media (max-width: 600px) {
     .header {
         top: 10px;
@@ -1178,7 +1178,7 @@ strong {
     }
 }
 
-/* Moins d'animations si demandé */
+
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;

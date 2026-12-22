@@ -4,7 +4,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const menu = document.getElementById('menu');
   const navLinks = Array.from(menu.querySelectorAll('a[href^="#"]'));
 
-  /* ---------- Menu mobile ---------- */
   function setMenu(open) {
     menu.classList.toggle('open', open);
     toggle.setAttribute('aria-expanded', String(open));
@@ -16,12 +15,12 @@ document.addEventListener('DOMContentLoaded', () => {
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
   window.addEventListener('resize', () => { if (window.innerWidth > 880) setMenu(false); });
 
-  /* ---------- Barre de navigation au défilement ---------- */
+
   const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 10);
   onScroll();
   window.addEventListener('scroll', onScroll, { passive: true });
 
-  /* ---------- Onglets des expériences ---------- */
+
   const tabs = Array.from(document.querySelectorAll('.tab'));
   const panels = Array.from(document.querySelectorAll('.tab-panel'));
 
@@ -48,7 +47,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  /* ---------- Lien actif + apparition ---------- */
+
   if ('IntersectionObserver' in window) {
     const sections = navLinks
       .map((link) => document.querySelector(link.getAttribute('href')))
